@@ -19,12 +19,12 @@ Healthcare Analytics | Machine Learning | Python | Power BI
 - Python
 
 ### Machine Learning 
-- sci-kit-learn
+- Sci-kit-learn
 - XGBoost
 - TensorFlow / Keras
 
 ### Data Analysis
-- pandas
+- Pandas
 - NumPy
 
 ### Visualization
