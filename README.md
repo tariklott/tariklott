@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Tarik Lott
 
-<!--
-**tariklott/tariklott** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Clinical Informatics Graduate Student
+Healthcare Analytics | Machine Learning | Python | Power BI
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- Clinical Informatics
+- Healthcare Analytics
+- Machine Learning
+- Predictive Modeling
+- Power BI Dashboards
+- Data Visualization
+
+## Technical Skills
+
+**Languages**
+- Python
+
+### Machine Learning 
+- sci-kit-learn
+- XGBoost
+- TensorFlow / Keras
+
+### Data Analysis
+- pandas
+- NumPy
+
+**Visualization**
+- Power BI
+- Tableau
+- Matplotlib
+
+### Tools
+- Github
+- Jupyter Notebook
+- Excel
+  
+## Featured Projects
+
+- 📊 Maryland COVID-19 Health Disparities Dashboard
+- 🏥 Clinical Informatics Portfolio (In Progress)
+
+## Currently Learning 
+- Clinical Informatics
+- Predictive Analytics
+
+## Outside of Informatics 
+
+When I'm not working with healthcare or sports datasets, I enjoy playing and watching sports as well as bowling. 
+## Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/tariklott/)
