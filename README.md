@@ -15,7 +15,7 @@ Healthcare Analytics | Machine Learning | Python | Power BI
 
 ## Technical Skills
 
-**Languages**
+### Languages
 - Python
 
 ### Machine Learning 
