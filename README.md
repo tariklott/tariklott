@@ -27,7 +27,7 @@ Healthcare Analytics | Machine Learning | Python | Power BI
 - pandas
 - NumPy
 
-**Visualization**
+### Visualization
 - Power BI
 - Tableau
 - Matplotlib
